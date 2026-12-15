@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nelia - Le manutenzioni nei condomini, dalla segnalazione al consuntivo</title>
+<meta name="author" content="Nelia">
+<meta name="description" content="Per le imprese edili che fanno manutenzioni nei condomini: racconti l'intervento una volta, a voce, e lo ritrovi nel preventivo e nel consuntivo per l'amministratore.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nelia - Le manutenzioni nei condomini, dalla segnalazione al consuntivo">
+<meta property="og:description" content="Racconti l'intervento una volta, a voce, e lo ritrovi nel preventivo e nel consuntivo per l'amministratore.">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/inter.css">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/extra.css">
+<!-- Meta Pixel (lo stesso di prova.mynelia.it) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','4167147603589375');fbq('track','PageView');
+</script>
+<style>
+.anim .a-su{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.anim .a-foto{opacity:0;transform:scale(.96);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.anim .a-su.visto,.anim .a-foto.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.anim .a-su,.anim .a-foto{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4167147603589375&amp;ev=PageView&amp;noscript=1" alt=""/></noscript>
+<div class="min-h-screen bg-white text-[#0D0D12]">
+  <header class="bg-[#0D0D12] px-5 pt-[28px] pb-4 md:pt-[39px] md:pb-4">
+    <div class="mx-auto flex max-w-[1200px] items-center justify-center">
+      <img src="assets/nelia-logo-v2.png" alt="Nelia" class="h-7 w-auto md:h-8" style="max-width:120px"/>
+    </div>
+  </header>
+  <section class="px-5 py-12 md:py-20 bg-[#0D0D12] text-white">
+<div class="mx-auto grid max-w-[1100px] items-center gap-10 md:grid-cols-[1.1fr_0.9fr]">
+<div class="space-y-5 md:space-y-6">
+<p class="text-[13px] font-medium uppercase tracking-wider text-white/60 md:text-[14px]">Per i titolari di imprese edili che fanno manutenzioni nei condomini e le seguono quasi tutte loro, dal telefono e dal furgone.</p>
+<h1 class="text-[30px] leading-[1.15] font-bold md:text-[44px] text-white"><span class="bg-nelia-gradient bg-clip-text text-transparent">Il tubo l'hai cambiato in mezza giornata.</span></h1>
+<p class="text-[20px] font-semibold leading-[1.3] text-white md:text-[26px]">E stasera sei ancora lì a scrivere il report per l'amministratore, con le foto da cercare nel telefono e l'avviso dell'acqua di giovedì ancora da fare.</p>
+<div class="space-y-5 text-[17px] leading-[1.75] text-white/85 md:text-[18px]">
+<p>E no, la colpa non è tua.</p>
+<p>È che le manutenzioni le seguiamo tutti con strumenti nati per altro: la chat dove le foto si perdono, il file Word dell'avviso con la data dell'altra volta, il gestionale pensato per il cantiere che dura sei mesi. Quello che resta fuori lo devi tenere a mente tu, e dopo quattro condomini in un giorno la memoria fa quello che può.</p>
+<p>Qui sotto ti spiego da dove nasce davvero il problema, e come l'ho risolto io, che di mestiere <strong class="font-bold text-[#A99DF5]">faccio l&#x27;impresario, non il venditore di software</strong>.</p>
+</div>
+<div class="pt-2"><a href="#form" class="bg-nelia-gradient flex min-h-[56px] w-full items-center justify-center rounded-[10px] px-6 py-3 text-center text-[17px] font-bold text-white shadow-[0_10px_30px_-10px_rgba(123,108,240,0.7)] transition active:scale-[0.99] md:inline-flex md:w-auto md:rounded-full md:px-8 md:hover:scale-[1.02]">Prepara la tua prossima manutenzione con noi →</a>
+<p class="mt-3 text-[14px] text-white/60">Sessione di lavoro guidata · ~15 minuti · gratis</p></div>
+<div class="mx-auto w-[62%] md:hidden"><div class="overflow-hidden rounded-[16px] shadow-[0_30px_80px_-30px_rgba(123,108,240,0.5)] ring-1 ring-white/10"><img src="assets/hero-nelia.jpg" width="770" height="1463" alt="Max Cambria, titolare di impresa edile, in cantiere" class="h-auto w-full object-cover"/></div></div>
+</div>
+<div class="hidden md:block"><div class="mx-auto w-[72%]"><div class="overflow-hidden rounded-[16px] shadow-[0_30px_80px_-30px_rgba(123,108,240,0.5)] ring-1 ring-white/10"><img src="assets/hero-nelia.jpg" width="770" height="1463" alt="Max Cambria, titolare di impresa edile, in cantiere" class="h-auto w-full object-cover"/></div></div></div>
+</div></section>
+<section id="lead" class="px-5 py-12 md:py-20 bg-white">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#3B2FA8] md:text-[14px]">La mia storia</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-[#0D0D12]">Le uscite nei condomini le conosco bene. Erano le mie.</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>Ti racconto una scena.</p>
+<p>L'amministratore mi segnala una perdita: la signora del quarto piano ha un tubo che perde, e l'acqua sta arrivando a quella del terzo. Noi in emergenza uscivamo in un'ora, due al massimo.</p>
+<p>Solo che arrivavo al palazzo e non avevo il numero di nessuna delle due. Richiamavo l'amministratore, lui cercava i condomini e poi mi richiamava, e intanto io e la squadra aspettavamo che qualcuno ci aprisse.</p><figure class="mx-auto w-[70%] max-w-[300px]"><div class="overflow-hidden rounded-[16px] shadow-[0_20px_50px_-20px_rgba(13,13,18,0.35)]"><img src="assets/max-telefono.jpg" width="900" height="1581" alt="Max Cambria al telefono in un appartamento in ristrutturazione" loading="lazy" class="h-auto w-full object-cover"/></div><figcaption class="mt-3 text-center text-[13px] leading-snug text-[#0D0D12]/55 md:text-[14px]">Max Cambria, titolare di Impresia S.r.l.</figcaption></figure><p>Non me lo ha raccontato un cliente. Ero io.</p>
+<p>E la perdita, una volta dentro, era la parte facile. Quello che mi portava via le giornate era tutto il resto, che toccava a me prima e dopo il lavoro:</p><div class="flex gap-4 rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-5"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] font-bold text-[#E11D48]">✕</span><p class="m-0">L'avviso per chiudere l'acqua, che va messo due o tre giorni prima. In quei giorni ero in giro a fare sopralluoghi, e o non riuscivo a passare o me ne scordavo.</p></div><div class="flex gap-4 rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-5"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] font-bold text-[#E11D48]">✕</span><p class="m-0">La squadra del giorno dopo, che doveva sapere che attrezzi portare, con quale furgone e in quanti andare.</p></div><div class="flex gap-4 rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-5"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] font-bold text-[#E11D48]">✕</span><p class="m-0">Il report di fine lavoro, con le foto del prima e del dopo e il motivo dell'intervento.</p></div><p>È lavoro che nessuno ti vede fare e che nessuno ti paga a parte.</p>
+<p>Il report io lo facevo sempre, anche quando non era obbligatorio, perché è meglio che di ogni lavoro resti traccia. Ma ogni volta ripartivo da zero a scrivere che condominio era, a che piano, cosa avevamo trovato e cosa avevamo fatto.</p>
+<p>E appena manca un'informazione, ricomincia il giro di telefonate:</p><div class="flex flex-wrap items-center justify-center gap-2 rounded-[14px] border border-black/10 bg-[#F6F6F9] p-5"><span class="rounded-full border px-4 py-2 text-[14px] font-bold border-black/10 bg-white text-[#0D0D12]">Condomino</span><span class="text-[#7B6CF0] font-bold">→</span><span class="rounded-full border px-4 py-2 text-[14px] font-bold border-black/10 bg-white text-[#0D0D12]">Amministratore</span><span class="text-[#7B6CF0] font-bold">→</span><span class="rounded-full border px-4 py-2 text-[14px] font-bold border-[#7B6CF0] bg-[#7B6CF0] text-white">Tu</span><span class="text-[#7B6CF0] font-bold">→</span><span class="rounded-full border px-4 py-2 text-[14px] font-bold border-black/10 bg-white text-[#0D0D12]">Squadra</span><span class="text-[#7B6CF0] font-bold">→</span><span class="rounded-full border px-4 py-2 text-[14px] font-bold border-black/10 bg-white text-[#0D0D12]">Idraulico</span></div><p>Ognuno ne sa un pezzo, e quello che deve metterli insieme, alla fine, sei sempre tu.</p>
+<p>E lavori pure bene, è questo il paradosso. Ma l'amministratore il tubo nuovo non lo vede, perché sta dietro il muro. Quello che vede è se l'avviso c'era e cosa gli hai mandato alla fine.</p>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:py-20 bg-[#F6F6F9]">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#3B2FA8] md:text-[14px]">Il problema</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-[#0D0D12]">Perché le manutenzioni ti mangiano le giornate, anche se il lavoro lo sai fare a occhi chiusi</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>Stare dietro a tanti interventi piccoli è più faticoso che seguire un cantiere grande, perché ogni volta cambiano il palazzo, le persone e la cosa da fare. I rimedi che usiamo tutti aiutano, ma arrivano fino a un certo punto.</p>
+</div><p class="mt-10 mb-4 text-[13px] font-bold uppercase tracking-wider text-[#E11D48]">Quello che usiamo tutti</p><div class="space-y-5"><div class="rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-6 shadow-[0_10px_30px_-15px_rgba(13,13,18,0.15)] md:p-8"><p class="mb-3 flex items-center gap-3 text-[18px] font-bold md:text-[20px]"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] text-[#E11D48]">✕</span>La chat di WhatsApp.</p><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>È comoda perché ce l'hai già in mano, e infatti le foto della perdita finiscono lì, insieme a quelle di altri tre condomini e agli auguri di compleanno. Poi dopo un mese l'amministratore ti chiede com'era il muro prima, e tu ti metti a scorrere.</p>
+</div></div><div class="rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-6 shadow-[0_10px_30px_-15px_rgba(13,13,18,0.15)] md:p-8"><p class="mb-3 flex items-center gap-3 text-[18px] font-bold md:text-[20px]"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] text-[#E11D48]">✕</span>Il file Word.</p><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>L'avviso dell'acqua lo fai partendo da quello vecchio. Cambi il condominio, cambi il giorno, e l'orario resta quello dell'altra volta. Te ne accorgi quando ti chiama il primo condomino (e di solito non chiama per ringraziare).</p>
+</div></div><div class="rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-6 shadow-[0_10px_30px_-15px_rgba(13,13,18,0.15)] md:p-8"><p class="mb-3 flex items-center gap-3 text-[18px] font-bold md:text-[20px]"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] text-[#E11D48]">✕</span>La memoria.</p><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>Al sopralluogo l'hai visto che serviva la scala alta. Poi è suonato il telefono, sei passato al condominio dopo, e alla squadra non l'hai detto. La mattina uno torna in magazzino a prenderla e l'altro aspetta davanti al portone, pagato da te.</p>
+</div></div><div class="rounded-[12px] border border-[#FFE4E6] bg-[#FFF5F5] p-6 shadow-[0_10px_30px_-15px_rgba(13,13,18,0.15)] md:p-8"><p class="mb-3 flex items-center gap-3 text-[18px] font-bold md:text-[20px]"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[15px] text-[#E11D48]">✕</span>E il gestionale da cantiere?</p><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>È fatto per i lavori lunghi, con il computo, gli stati di avanzamento e la contabilità. Per cambiare un tubo ti chiede di compilare le stesse cose di una ristrutturazione: lo fai la prima volta, e alla terza torni al foglietto sul cruscotto.</p>
+</div></div></div><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 mt-10">
+<p>Ecco la cosa che io ho capito facendole, e che di solito non ti dice nessuno:</p><div class="my-8 border-y border-[#7B6CF0]/40 py-6 text-center"><p class="text-[20px] font-bold leading-[1.35] md:text-[24px]">In una manutenzione il lavoro è piccolo, ma i passaggi intorno sono quasi gli stessi di un cantiere grande.</p></div><p>C'è la chiamata, il sopralluogo, il preventivo quando serve, il materiale da comprare, la squadra da organizzare, l'avviso, le foto, il conto. In una ristrutturazione questi passaggi li spalmi su sei mesi. Qui li devi fare tutti per un lavoro che dura quattro ore.</p><div class="space-y-3"><div class="rounded-[14px] border border-black/10 bg-white p-5"><p class="m-0 font-bold">Cambi un pezzo di colonna?</p><p class="mt-2">Devi dire a tutto il palazzo in che giorno e a che ora resta senz'acqua.</p></div><div class="rounded-[14px] border border-black/10 bg-white p-5"><p class="m-0 font-bold">C'è di mezzo l'assicurazione del condominio?</p><p class="mt-2">Le servono un prima, un dopo e il motivo dell'intervento.</p></div></div><p>Finché ne segui uno, questi passaggi li hai tutti in testa. Ma in una settimana ne segui tre o quattro, in palazzi diversi, e ognuno è fermo a un punto diverso: a uno manca l'avviso, a un altro il materiale, a un altro ancora il report.</p>
+<p><strong>Per questo le cose si perdono: perché ogni pezzo sta in un posto diverso.</strong> Le foto nella chat, l'avviso nel computer, il numero della signora su un foglietto, la scala nella tua testa. E l'unico che li collega sei tu.</p>
+<p>Puoi essere la persona più ordinata del mondo, ma se prendi due condomini in più, le cose da tenere a mente aumentano e la testa resta una.</p>
+</div>
+</div>
+</section>
+<section class="bg-nelia-gradient px-5 py-12 text-center text-white md:py-16"><p class="text-[13px] font-bold uppercase tracking-[0.2em] text-white/80">Con Nelia</p><p class="mx-auto mt-3 max-w-[760px] text-[28px] font-bold leading-[1.2] md:text-[40px]">Lo racconti una volta, a voce.</p><p class="mx-auto mt-3 max-w-[560px] text-[17px] text-white/85">E lo ritrovi scritto nei passaggi dopo.</p></section>
+<section class="px-5 py-12 md:py-20 bg-[#0D0D12] text-white">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#A99DF5] md:text-[14px]">La soluzione</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-white">Dentro Nelia ogni manutenzione sta in un posto solo, dalla segnalazione al consuntivo.</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85">
+<p>Ho preso il giro che facevo io, passaggio per passaggio, e l'ho messo dentro Nelia, il gestionale che avevo costruito prima per la mia impresa, per i preventivi e per i cantieri.</p>
+<p>Adesso dentro ci sono anche le manutenzioni nei condomini, e funzionano così.</p><div class="space-y-3"><div class="flex gap-4 rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><span class="text-[28px] font-bold leading-none text-[#A99DF5]">1</span><p class="m-0">Al sopralluogo fai le foto col telefono, tieni premuto un tasto e racconti a voce cos'è successo, come lo diresti a un collega. Nelia lo scrive, tu lo rileggi e correggi quello che non va. Lì stesso segni cosa serve: la scala, l'idraulico, i materiali da comprare.</p></div><div class="flex gap-4 rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><span class="text-[28px] font-bold leading-none text-[#A99DF5]">2</span><p class="m-0">Da quello che hai segnato Nelia prepara una proposta di lavoro e calcola il preventivo, con la tua tariffa e il tuo ricarico. La cambi come vuoi tu, e se il lavoro è piccolo e il preventivo non serve, vai avanti senza. Poi metti il giorno e chi ci va.</p></div><div class="flex gap-4 rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><span class="text-[28px] font-bold leading-none text-[#A99DF5]">3</span><p class="m-0">Quando il lavoro è fatto segni la giornata. La descrizione la trovi già impostata da quello che avevate programmato: se sul posto è cambiato qualcosa la correggi, poi metti le ore, i materiali e le foto.</p></div></div><p>E qui succede la cosa che la chat e il file Word non possono fare: <strong class="text-[#A99DF5]">ogni passaggio parte da quello che hai già messo nel passaggio prima.</strong></p><div class="space-y-3"><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><p class="m-0 font-bold text-white">La macchia che hai fotografato al sopralluogo?</p><p class="mt-2 text-white/85">È già la foto del «prima» nel consuntivo.</p></div><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><p class="m-0 font-bold text-white">Quello che hai raccontato a voce?</p><p class="mt-2 text-white/85">È già la prima parte del report, quella che spiega perché siete intervenuti.</p></div><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><p class="m-0 font-bold text-white">Il telefono della signora del quarto piano, che hai scritto durante l'emergenza?</p><p class="mt-2 text-white/85">Resta nella scheda di quel condominio, così la prossima volta che lì perde un tubo apri la scheda e chiami lei.</p></div></div><p>E l'avviso dell'acqua? Lo trovi dentro l'intervento. Scegli il tipo, controlli giorno e orario, e il cartello è già scritto, col tuo logo e il nome del condominio. Ce ne sono cinque: acqua chiusa, impianto svuotato, impianto riaperto, riscaldamento spento, corrente staccata.</p><figure class="mx-auto w-full max-w-[340px]"><div class="rounded-[12px] bg-white p-6 text-[14px] leading-[1.5] text-[#0D0D12] shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)]">
+<div class="flex items-center gap-2 border-b-2 border-[#0D0D12] pb-3"><span class="flex h-8 w-8 items-center justify-center rounded bg-[#0D0D12] text-[12px] font-bold text-white">TL</span><span class="font-semibold">Il tuo logo</span></div>
+<div class="mt-5 text-center text-[19px] font-bold">AVVISO AI CONDOMINI</div><div class="mt-1 text-center text-[12px] text-[#0D0D12]/60">Condominio di esempio</div>
+<div class="mt-5">Spettabili condomini,</div><div class="mt-2">per lavori di manutenzione, <b>giovedì 14/01/2027</b> dalle ore <b>09:00</b> alle ore <b>12:00</b></div>
+<div class="my-4 rounded border-2 border-[#0D0D12] py-3 text-center text-[15px] font-bold">SARÀ CHIUSA L'ACQUA</div>
+<div>Ci scusiamo per il disagio e vi ringraziamo per la collaborazione.</div></div>
+<figcaption class="mt-3 text-center text-[13px] text-white/60">Esempio dell'avviso che esce da Nelia</figcaption></figure><p>Lo mandi all'amministratore per email con un tasto, e la mail gli chiede di farlo affiggere. Se nei tuoi palazzi al portone ci pensa il custode, il suo numero è nella scheda del condominio. Se ci pensate voi, lo stampi e lo dai a chi passa di lì. Nelia il foglio non te lo appende, però lo prepari mentre fissi il giorno, quando ci stai già pensando.</p><div class="grid gap-3 md:grid-cols-3"><div class="rounded-[14px] border border-[#7B6CF0]/50 bg-[#7B6CF0]/10 p-5 text-center"><div class="text-[40px] font-bold leading-none text-[#A99DF5]">1</div><div class="mt-2 text-[14px] font-bold uppercase tracking-wider">volta</div><div class="mt-1 text-[14px] leading-snug text-white/70">racconti cos’è successo, a voce</div></div><div class="rounded-[14px] border border-[#7B6CF0]/50 bg-[#7B6CF0]/10 p-5 text-center"><div class="text-[40px] font-bold leading-none text-[#A99DF5]">5</div><div class="mt-2 text-[14px] font-bold uppercase tracking-wider">avvisi</div><div class="mt-1 text-[14px] leading-snug text-white/70">già scritti, col tuo logo</div></div><div class="rounded-[14px] border border-[#7B6CF0]/50 bg-[#7B6CF0]/10 p-5 text-center"><div class="text-[40px] font-bold leading-none text-[#A99DF5]">3</div><div class="mt-2 text-[14px] font-bold uppercase tracking-wider">momenti</div><div class="mt-1 text-[14px] leading-snug text-white/70">per le foto: prima, durante e dopo</div></div></div><p>Alla fine esce il consuntivo in PDF, con quello che avete trovato, quello che avete fatto giorno per giorno, le foto e l'importo. È il report che prima scrivevi la sera.</p>
+<p>Quanto tempo ti fa risparmiare? Questa parte di Nelia è appena arrivata, quindi un numero serio ancora non ce l'ho, e non me lo invento. Per questo più sotto ti propongo di provarla su un lavoro tuo.</p>
+<p>Come lavora Nelia però te lo può dire chi la usa già per i preventivi. Questo è il messaggio di un geometra che aveva appena iniziato:</p>
+</div><div class="mt-8 grid items-center gap-6 md:grid-cols-[1.2fr_0.8fr]"><blockquote class="rounded-[16px] border border-white/10 bg-white/[0.05] p-6 text-[19px] italic leading-[1.55] text-white md:text-[20px]">"Solo stamattina abbiamo fatto un preventivo per una ristrutturazione parziale e 2 computi interi per ristrutturazioni totali... Fino alla settimana scorsa ci avremmo messo come minimo una settimana per fare tutto ciò... Veramente pazzesca Nelia"<footer class="mt-4 text-[15px] not-italic text-white/60">Geom. Patrick, GPM Edilizia</footer></blockquote><div class="mx-auto w-full max-w-[340px]"><img src="assets/wa-gpm.jpg" width="852" height="1034" alt="Messaggio WhatsApp del Geom. Patrick, GPM Edilizia" loading="lazy" class="w-full rounded-[14px] shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)]"/></div></div><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85 mt-10">
+<p>E qui rispondo alla domanda che ti sta girando in testa: "ma quindi è l'ennesimo gestionale".</p><div class="grid gap-3 md:grid-cols-2"><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><div class="text-[13px] font-bold uppercase tracking-wider text-white/60">Gli altri</div><p class="mt-2">Ti danno delle caselle vuote, e la sera le riempi tu.</p></div><div class="rounded-[14px] border border-[#7B6CF0]/50 bg-[#7B6CF0]/10 p-5"><div class="text-[13px] font-bold uppercase tracking-wider text-[#A99DF5]">Nelia</div><p class="mt-2 font-bold text-white">Racconti l'intervento mentre sei lì, e lo ritrovi scritto nei passaggi dopo.</p></div></div><p>La differenza viene da una cosa banale: il giro di una manutenzione lo conosci solo se l'hai fatto, con l'amministratore al telefono e la squadra che ti aspetta sotto.</p>
+</div><div class="mt-10 text-center"><a href="#form" class="bg-nelia-gradient inline-flex min-h-[56px] items-center justify-center rounded-full px-8 py-3 text-[17px] font-bold text-white shadow-[0_10px_30px_-10px_rgba(123,108,240,0.7)]">Prepara la tua prossima manutenzione con noi →</a><p class="mt-3 text-[14px] text-white/60">Sessione di lavoro guidata · ~15 minuti · gratis</p></div>
+</div>
+</section>
+<section class="px-5 py-12 md:py-20 bg-white">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#3B2FA8] md:text-[14px]">Cosa cambia per te</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-[#0D0D12]">Il consuntivo fatto bene non ti toglie solo una serata. È quello che l'amministratore vede di te.</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>Mettiti un attimo al suo posto. Nel bagno del quarto piano lui non c'era, ma quando i condomini gli chiedono perché hanno speso quei soldi, a rispondere dev'essere lui.</p><div class="space-y-3"><div class="rounded-[14px] border border-[#FFE4E6] bg-[#FFF5F5] p-6"><div class="text-[13px] font-bold uppercase tracking-wider text-[#E11D48]">Prima</div><p class="mt-2">Gli arriva la tua fattura con scritto «riparazione perdita» e un importo. Un condomino chiede spiegazioni, lui chiama te, e tu ti metti a cercare le foto nella chat. Se poi c'è di mezzo l'assicurazione, vi dovete risentire anche per quella.</p></div><div class="rounded-[14px] border border-[#7B6CF0]/40 bg-[#F6F6F9] p-6"><div class="text-[13px] font-bold uppercase tracking-wider text-[#3B2FA8]">Con Nelia</div><p class="mt-2">Gli arriva un PDF dove si vedono la macchia sul soffitto del terzo, il tubo rotto e il muro richiuso. C'è scritto cosa avete fatto e in che giorno, e in fondo c'è l'importo. Se qualcuno gli chiede spiegazioni, gira quello.</p></div><div class="rounded-[14px] border border-[#7B6CF0]/40 bg-[#F6F6F9] p-6"><div class="text-[13px] font-bold uppercase tracking-wider text-[#3B2FA8]">Dopo sei mesi</div><p class="mt-2">Ti chiama perché al quarto piano c'è di nuovo una macchia. Tu apri l'archivio, trovi l'intervento con le foto e le date, e gli rispondi mentre siete ancora al telefono.</p></div></div><p>Non ti prometto che ti darà altri dieci condomini. Però quando deve scegliere chi chiamare, si ricorda anche di questo:</p><div class="space-y-3"><div class="flex items-center gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#7B6CF0] text-[14px] font-bold text-white">✓</span><span>l'avviso gli è arrivato prima del lavoro</span></div><div class="flex items-center gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#7B6CF0] text-[14px] font-bold text-white">✓</span><span>le foto erano in ordine</span></div><div class="flex items-center gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#7B6CF0] text-[14px] font-bold text-white">✓</span><span>il conto lo ha potuto girare ai condomini così com'era</span></div></div><p>È quello che gli fa dire "questa è un'impresa organizzata".</p>
+<p>E cambia qualcosa anche per i tuoi. Alla squadra continui a parlarci tu, ma la sera prima apri l'intervento e leggi cosa devono caricare sul furgone, invece di provare a ricordartelo.</p>
+<p>Poi capita che da una manutenzione nasca un lavoro grosso, il tetto da rifare o la facciata. Nelia ti segue anche lì, con il preventivo, il cantiere e la contabilità. Su questa parte ti faccio leggere un titolare che ci tiene i suoi cantieri, il messaggio mi è arrivato alle 21:58:</p>
+</div><div class="mt-8 grid items-center gap-6 md:grid-cols-[1.2fr_0.8fr]"><blockquote class="rounded-[16px] border border-white/10 bg-[#0D0D12] p-6 text-[19px] italic leading-[1.55] text-white md:text-[20px]">"In questo momento abbiamo 6 cantieri aperti e non sai quanto sono tranquillo visto che non mi sfugge manco più il costo di un sacco di malta. Contabilità sempre in ordine!! Veramente tanta roba"<footer class="mt-4 text-[15px] not-italic text-white/60">Leonardo S.r.l.</footer></blockquote><div class="mx-auto w-full max-w-[340px]"><img src="assets/wa-leonardo.jpg" width="852" height="732" alt="Messaggio WhatsApp da Leonardo S.r.l." loading="lazy" class="w-full rounded-[14px] shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)]"/></div></div><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 mt-10">
+<p>Lui parla di cantieri, ma quella tranquillità è la stessa che volevo io quando seguivo i condomini.</p>
+</div>
+</div>
+</section>
+<section class="px-5 py-12 md:py-20 bg-[#F6F6F9]">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#3B2FA8] md:text-[14px]">I conti</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-[#0D0D12]">Facciamo due conti (quelli che sulle manutenzioni non fa mai nessuno, perché "tanto sono lavoretti")</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6">
+<p>Prendi tre interventi a settimana, e per ognuno metti mezz'ora fra cercare le foto, scrivere il report e mandarlo all'amministratore. Sono più di sei ore al mese, e di solito sono ore di sera. Se ci metti di meno, rifai il conto con i tuoi numeri.</p>
+<p>Poi ci sono le mattine che saltano:</p><div class="flex gap-4 rounded-[12px] border border-[#FFE4E6] bg-white p-5"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[18px] font-bold text-[#E11D48]">−</span><p class="m-0">L'avviso che non era appeso, con l'idraulico e due operai sul posto e l'acqua che non puoi chiudere.</p></div><div class="flex gap-4 rounded-[12px] border border-[#FFE4E6] bg-white p-5"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFE4E6] text-[18px] font-bold text-[#E11D48]">−</span><p class="m-0">Il viaggio in magazzino per la scala, con uno che guida e l'altro che aspetta.</p></div><p>Quante volte ti è successo quest'anno? Due? Cinque?</p>
+<p>Quelle ore le hai pagate tu, perché all'amministratore una mattina persa non la puoi mettere in conto. E due mattine con tre persone ferme sono ventiquattro ore pagate: moltiplicale per quanto ti costa un'ora dei tuoi.</p><div class="grid grid-cols-2 gap-3"><div class="rounded-[14px] border border-[#7B6CF0]/40 bg-white p-5 text-center"><div class="text-[32px] font-bold leading-none text-[#3B2FA8] md:text-[40px]">497 €</div><div class="mt-2 text-[14px] leading-snug text-[#0D0D12]/70">al mese, Nelia con il piano Team</div></div><div class="rounded-[14px] border border-[#FFE4E6] bg-[#FFF5F5] p-5 text-center"><div class="text-[32px] font-bold leading-none text-[#E11D48] md:text-[40px]">24 ore</div><div class="mt-2 text-[14px] leading-snug text-[#0D0D12]/70">pagate a vuoto, in due mattine saltate</div></div></div><p>Nei mesi in cui non salta niente restano le sere. E il piano Team non serve solo alle manutenzioni: dentro ci sono anche i cantieri, la contabilità, gli ordini e la cassa, quindi il conto fallo su tutta l'impresa.</p>
+<p>Il dettaglio del piano lo trovi qui sotto nelle domande frequenti, senza giochini.</p>
+<p>Ma prima c'è una cosa più importante del prezzo: vedere se funziona sul TUO modo di lavorare. Ed è esattamente quello che ti propongo.</p>
+</div><div class="mt-10 text-center"><a href="#form" class="bg-nelia-gradient inline-flex min-h-[56px] items-center justify-center rounded-full px-8 py-3 text-[17px] font-bold text-white shadow-[0_10px_30px_-10px_rgba(123,108,240,0.7)]">Prepara la tua prossima manutenzione con noi →</a><p class="mt-3 text-[14px] text-[#0D0D12]/60">Sessione di lavoro guidata · ~15 minuti · gratis</p></div>
+</div>
+</section>
+<section id="offerta" class="px-5 py-12 md:py-20 bg-[#0D0D12] text-white">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#A99DF5] md:text-[14px]">La proposta</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-white">Prepara la tua prossima manutenzione con noi. Sul serio, non per modo di dire.</h2><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85">
+<p>Le demo con le slide e il condominio finto le fanno tutti, e del TUO lavoro non ti dicono niente. Noi facciamo una sessione di lavoro vera, su un intervento vero.</p>
+<p>Funziona così:</p>
+</div><div class="mt-6 grid gap-3 md:grid-cols-3"><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><div class="text-[28px] font-bold text-[#A99DF5]">1</div><div class="mt-1 text-[16px] leading-[1.6]">Prenoti</div></div><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><div class="text-[28px] font-bold text-[#A99DF5]">2</div><div class="mt-1 text-[16px] leading-[1.6]">Ti presenti con una manutenzione che devi fare davvero (una perdita, un pezzo di intonaco, il cancello che non chiude) e con le foto che hai nel telefono</div></div><div class="rounded-[14px] border border-white/10 bg-white/[0.04] p-5"><div class="text-[28px] font-bold text-[#A99DF5]">3</div><div class="mt-1 text-[16px] leading-[1.6]">E la prepari TU, con Nelia, guidato da noi passo passo.</div></div></div><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85 mt-10">
+<p class="text-[20px] font-bold text-white md:text-[22px]">⏱ Quindici minuti, in videochiamata.</p><p>Carichi le foto, racconti a voce cos'è successo e vedi il sopralluogo che si scrive. Metti il giorno e chi ci va, e se c'è da chiudere l'acqua prepari anche l'avviso per i condomini.</p>
+<p>Poi ti facciamo vedere il resto del giro, fino al consuntivo che parte per l'amministratore.</p>
+<p>Non te la prepariamo noi: lo fai tu, con le tue mani, perché è l'unico modo per capire se lo strumento parla la tua lingua.</p>
+</div><div class="my-10 rounded-[12px] border border-[#7B6CF0]/50 bg-white/[0.02] p-7 md:p-8"><p class="mb-4 flex items-center gap-3 text-[18px] font-bold text-white md:text-[20px]"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#7B6CF0] text-[18px]">🛡</span>La garanzia, detta da impresario a impresario:</p><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85">
+<p>la sessione è gratis, quindi se in quei quindici minuti non esce un intervento più in ordine di come l'avresti preparato da solo, hai perso un quarto d'ora e un caffè.</p>
+<p>Se invece Nelia la prendi e poi non fa quello che hai visto in sessione, c'è la garanzia soddisfatto o rimborsato sull'abbonamento: o funziona, o non la paghi.</p>
+</div></div><div class="text-[17px] leading-[1.75] md:text-[18px] space-y-5 md:space-y-6 text-white/85">
+<p><strong class="text-[#A99DF5]">Una cosa vera sui posti:</strong> in videochiamata ci trovi noi, non un call center. Per questo ogni settimana ne facciamo poche, e se ti diamo una data un po' lontana è perché prima di te c'è qualcun altro.</p>
+</div><div class="mt-10"><form id="form" novalidate class="rounded-[12px] bg-white p-6 shadow-[0_20px_60px_-30px_rgba(59,47,168,0.5)] md:p-8">
+            <p class="mb-6 text-[17px] font-medium text-[#0D0D12] md:text-[18px]">Lascia i tuoi dati: <span class="font-bold">ti chiamiamo noi</span> per fissare la sessione.</p>
+            <div class="space-y-4">
+              <label for="nome" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Nome</span>
+                <input id="nome" type="text" autocomplete="given-name" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] placeholder-black/30 outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px" name="given-name" value=""/>
+                <span data-errore="nome" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="cognome" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Cognome</span>
+                <input id="cognome" type="text" autocomplete="family-name" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] placeholder-black/30 outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px" name="family-name" value=""/>
+                <span data-errore="cognome" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="email" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Email</span>
+                <input id="email" type="email" autocomplete="email" inputmode="email" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] placeholder-black/30 outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px" name="email" value=""/>
+                <span data-errore="email" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="telefono" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Cellulare</span>
+                <input id="telefono" type="tel" autocomplete="tel" inputmode="tel" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] placeholder-black/30 outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px" name="tel" value=""/>
+                <span data-errore="telefono" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="azienda" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Nome della ditta</span>
+                <input id="azienda" type="text" autocomplete="organization" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] placeholder-black/30 outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px" name="organization" value=""/>
+                <span data-errore="azienda" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="forma" class="block">
+                <span class="mb-1.5 block text-[14px] font-medium text-[#0D0D12]">Forma societaria</span>
+                <select id="forma" name="forma-societaria" class="block w-full rounded-[10px] border border-black/10 bg-white px-4 py-3 text-[17px] text-[#0D0D12] outline-none focus:border-[#7B6CF0] focus:ring-2 focus:ring-[#7B6CF0]/30 " style="min-height:52px">
+                  <option value="" selected disabled>Scegli…</option>
+                  <option>Impresa individuale</option>
+                  <option>Srl</option>
+                  <option>Srls</option>
+                  <option>Altra forma societaria</option>
+                </select>
+                <span data-errore="forma" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              </label>
+              <label for="privacy" class="flex items-start gap-3 pt-2 text-[14px] leading-[1.5] text-[#0D0D12]/80">
+                <input id="privacy" type="checkbox" class="mt-1 h-5 w-5 shrink-0 accent-[#3B2FA8]" name="privacy"/>
+                <span>Ho letto l&#x27;<a href="https://prova.mynelia.it/privacy" target="_blank" rel="noopener" class="underline">informativa privacy</a> e acconsento a essere ricontattato.</span>
+              </label>
+              <span data-errore="privacy" hidden class="mt-1.5 block text-[13px] font-medium text-red-600"></span>
+              <button id="invia" type="submit" class="bg-nelia-gradient mt-2 flex w-full items-center justify-center rounded-[10px] px-6 py-3 text-[18px] font-bold text-white shadow-[0_10px_30px_-10px_rgba(123,108,240,0.7)] transition active:scale-[0.99] disabled:opacity-70" style="min-height:56px">Prepara la tua prossima manutenzione con noi →</button>
+              <p id="errore-invio" hidden class="text-center text-[14px] font-medium text-red-600"></p>
+              <p class="pt-1 text-center text-[14px] text-[#0D0D12]/60">Sessione di lavoro guidata · ~15 minuti · gratis</p>
+            </div>
+          </form></div>
+</div>
+</section>
+<section class="px-5 py-12 md:py-20 bg-white">
+<div class="mx-auto w-full max-w-[680px]">
+<p class="mb-3 text-[13px] font-medium uppercase tracking-wider text-[#3B2FA8] md:text-[14px]">Domande</p><h2 class="text-[24px] leading-[1.2] font-bold md:text-[32px] mb-8 text-[#0D0D12]">Le domande che ti stai facendo</h2><div class="mt-4"><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="true" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“Sarà complicato come i soliti gestionali. Io non ho tempo di imparare un software.”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform rotate-45" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>Nelia segue il giro che fai già: vai a vedere, fai le foto, dici cosa c'è da fare, ci mandi la squadra. La differenza è che parli invece di scrivere. Una cosa te la dico subito: i nomi e i telefoni dei condomini li devi inserire tu, una volta. Puoi farlo un po' alla volta, partendo dal palazzo dove ti chiamano più spesso.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“Ho già la segretaria che scrive agli amministratori.”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>E tienitela stretta. Ma la segretaria nel bagno del quarto piano non c'era, quindi per scrivere il report deve telefonare a te, e tu glielo racconti la sera, quando ti ricordi la metà. Con Nelia lo racconti mentre sei lì, e lei in ufficio trova già le foto e il testo da controllare e mandare.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“Le foto le mando su WhatsApp e il report me lo scrive ChatGPT, gratis.”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>Si può fare. Però ogni volta devi ritrovare le foto, rispiegare tutto da capo e copiare il testo da qualche parte, e intanto l'avviso, il preventivo e le ore della squadra restano fuori. Nelia parte da quello che hai detto tu al sopralluogo, te lo fa correggere e poi lo usa anche nei passaggi dopo. E tra sei mesi lo ritrovi nell'archivio, con le foto attaccate.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“Quanto costa?”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>Le manutenzioni sono dentro il <strong>Piano Team completo</strong>, che costa <strong>497 euro al mese</strong>. Nello stesso piano hai anche la gestione dei cantieri, l'amministrazione, gli ordini dei materiali e la cassa, quindi quando da una manutenzione nasce un lavoro grosso lo segui nello stesso posto. La sessione è gratuita e non ti impegna a niente: prima vedi, poi decidi.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“E se lo pago, lo uso due mesi e poi lo lascio lì come tutti gli altri?”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>Rischio reale, lo conosco. Per questo la prima manutenzione la prepari in sessione, prima ancora di pagare: se lo strumento non ti entra in mano subito, meglio saperlo gratis. E se dopo l'acquisto non fa quello che hai visto, c'è il soddisfatto o rimborsato.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“I miei prezzi non sono quelli standard. Con gli amministratori ho le mie tariffe.”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>Meglio così. La tariffa oraria la scrivi tu, il ricarico sui materiali lo decidi tu, e il costo dell'uscita in emergenza pure. Nelia fa il conto con i tuoi numeri, e scegli tu se nel consuntivo l'amministratore vede il dettaglio dei prezzi o solo l'importo in fondo.</p></div></div><div class="border-b border-black/10"><button type="button" data-faq aria-expanded="false" class="flex w-full items-start justify-between gap-4 py-5 text-left"><span class="text-[17px] font-bold text-[#0D0D12] md:text-[19px]">“Chi c'è dietro? L'ennesima software house?”</span><span class="mt-1 shrink-0 text-[#3B2FA8] transition-transform" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span></button><div hidden class="text-[17px] leading-[1.75] md:text-[18px] pb-6 space-y-5 md:space-y-6"><p>No: un'impresa edile. Mi chiamo Max Cambria, sono titolare di Impresia S.r.l. e le manutenzioni per gli amministratori le ho seguite io, con le uscite in emergenza e i cartelli da appendere. Ho anche uno showroom di materiali edili in centro a Lissone, e ne stiamo aprendo un secondo ad Arcore. Nelia l'ho costruita perché il problema ce l'avevo io per primo.</p><figure class="mx-auto w-full"><div class="overflow-hidden rounded-[16px] shadow-[0_20px_50px_-20px_rgba(13,13,18,0.35)]"><img src="assets/max-cantiere.jpg" width="960" height="720" alt="Max Cambria in cantiere" loading="lazy" class="h-auto w-full object-cover"/></div><figcaption class="mt-3 text-center text-[13px] leading-snug text-[#0D0D12]/55 md:text-[14px]">Max Cambria, impresario edile e fondatore di Nelia</figcaption></figure></div></div></div><div class="mt-12"><a href="#form" class="bg-nelia-gradient flex w-full items-center justify-center rounded-[10px] px-6 py-4 text-center text-[18px] font-bold text-white shadow-[0_10px_30px_-10px_rgba(123,108,240,0.7)]" style="min-height:56px">Prepara la tua prossima manutenzione con noi →</a><p class="mt-4 text-center text-[14px] leading-[1.6] text-[#0D0D12]/60 md:text-[15px]">Un intervento vero, il tuo. 15 minuti. Se non esce più in ordine di come l'avresti preparato da solo, hai perso un caffè.</p></div>
+</div>
+</section>
+<footer class="bg-[#0D0D12] px-5 py-8 text-white/60">
+    <div class="mx-auto flex max-w-[1100px] flex-col items-center gap-4 text-[13px] md:flex-row md:items-center md:justify-between">
+      <div class="flex flex-col items-center gap-3 md:flex-row">
+        <img src="assets/nelia-logo-v2.png" alt="Nelia" class="h-6 w-auto"/>
+        <span class="text-center md:text-left">Nelia · Impresia Group s.r.l. · P.IVA 14717100961</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="https://prova.mynelia.it/privacy" target="_blank" rel="noopener" class="hover:text-white">Privacy Policy</a>
+        <a href="https://prova.mynelia.it/cookie" target="_blank" rel="noopener" class="hover:text-white">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+  <div id="barra-fissa" class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#0D0D12]/95 px-4 py-3 backdrop-blur transition-transform duration-300 md:hidden translate-y-full">
+    <a href="#form" class="bg-nelia-gradient flex h-[52px] w-full items-center justify-center rounded-[10px] text-[16px] font-bold text-white">Prepara la tua manutenzione →</a>
+  </div>
+</div>
+
+<div id="cookie-banner" class="fixed inset-x-0 bottom-0 z-[100] border-t border-white/10 bg-[#0D0D12]/95 px-4 py-4 backdrop-blur transition-all duration-300 md:bottom-4 md:left-auto md:right-4 md:max-w-[420px] md:rounded-[12px] md:border md:border-white/10 md:px-5 md:py-5" role="dialog" aria-live="polite">
+  <div class="flex flex-col gap-4 md:flex-row md:items-center md:gap-5">
+    <p class="text-[14px] leading-[1.55] text-white/80">Utilizziamo cookie tecnici e di terze parti per migliorare l&#x27;esperienza. Continuando accetti la nostra <a href="https://prova.mynelia.it/cookie" target="_blank" rel="noopener" class="underline text-white/90 hover:text-white">Cookie Policy</a>.</p>
+    <button type="button" id="cookie-ok" class="w-fit shrink-0 rounded-[8px] border border-white/30 bg-white/10 px-4 py-2 text-[13px] font-medium text-white transition hover:bg-white/20 active:scale-[0.99]">Accetta</button>
+  </div>
+</div>
+
+<script>
+// Da dove arriva la visita (come prova.mynelia.it): una volta per sessione.
+(function () {
+  try {
+    if (!sessionStorage.getItem('nelia_utm_captured')) {
+      var q = new URLSearchParams(window.location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(function (k) {
+        sessionStorage.setItem('nelia_' + k, q.get(k) || '');
+      });
+      sessionStorage.setItem('nelia_landing_url', window.location.href);
+      sessionStorage.setItem('nelia_referrer', document.referrer || '');
+      sessionStorage.setItem('nelia_utm_captured', '1');
+    }
+  } catch (e) {}
+})();
+// FAQ: apri/chiudi
+document.querySelectorAll('[data-faq]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var a = b.nextElementSibling; while (a && a.tagName !== 'DIV') a = a.nextElementSibling;
+    var aperta = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', aperta ? 'false' : 'true');
+    b.querySelector('[aria-hidden]').classList.toggle('rotate-45', !aperta);
+    if (a) a.hidden = aperta;
+  });
+});
+// Barra fissa sul telefono: compare dalla sezione offerta in giu'.
+(function () {
+  var s = document.getElementById('lead'), barra = document.getElementById('barra-fissa');
+  if (!s || !barra || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.boundingClientRect.top < 0) { barra.classList.remove('translate-y-full'); barra.classList.add('translate-y-0'); }
+      else if (e.isIntersecting) { barra.classList.add('translate-y-full'); barra.classList.remove('translate-y-0'); }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -100% 0px' }).observe(s);
+})();
+// Banner cookie
+(function () {
+  var c = document.getElementById('cookie-banner');
+  try { if (localStorage.getItem('nelia-cookie-consent') === 'true') c.remove(); } catch (e) {}
+  document.getElementById('cookie-ok').addEventListener('click', function () {
+    try { localStorage.setItem('nelia-cookie-consent', 'true'); } catch (e) {}
+    c.remove();
+  });
+})();
+// Modulo: stessi controlli e stessi invii di prova.mynelia.it
+// (email a info@mynelia.it con FormSubmit + contatto a Squadd), poi grazie.html.
+(function () {
+  var form = document.getElementById('form');
+  var bottone = document.getElementById('invia');
+  var testoBottone = bottone.textContent;
+  var erroreInvio = document.getElementById('errore-invio');
+  function pulito(v) {
+    var t = v.replace(/[  -‍  　﻿]/g, ' ').replace(/[‐-―−]/g, '-').replace(/[^\d+\s]/g, ' ').replace(/\s{2,}/g, ' ');
+    var piu = t.trimStart().startsWith('+');
+    t = t.replace(/\+/g, '');
+    return (piu ? '+' + t.trimStart() : t).replace(/^\s+/, '');
+  }
+  function cellulare(v) {
+    var t = pulito(v), piu = t.trimStart().startsWith('+'), r = t.replace(/\D/g, '');
+    if (!r) return null;
+    if (piu || r.startsWith('00')) { if (r.startsWith('00')) r = r.slice(2); if (!r.startsWith('39')) return null; r = r.slice(2); }
+    return /^3\d{8,9}$/.test(r) ? '+39' + r : null;
+  }
+  function val(id) { return document.getElementById(id).value; }
+  function sessione(k) { try { return sessionStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function mostraErrore(id, testo) {
+    var s = form.querySelector('[data-errore="' + id + '"]');
+    var campo = document.getElementById(id);
+    if (s) { s.textContent = testo || ''; s.hidden = !testo; }
+    if (campo && campo.type !== 'checkbox') {
+      campo.classList.toggle('border-red-500', !!testo);
+      campo.classList.toggle('border-black/10', !testo);
+      if (testo) campo.setAttribute('aria-invalid', 'true'); else campo.removeAttribute('aria-invalid');
+    }
+  }
+  function controlla() {
+    var e = {};
+    if (!val('nome').trim()) e.nome = 'Inserisci il tuo nome';
+    if (!val('cognome').trim()) e.cognome = 'Inserisci il tuo cognome';
+    var em = val('email').trim();
+    if (!em) e.email = 'Inserisci la tua email';
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) e.email = "Inserisci un'email valida";
+    var cel = val('telefono').trim();
+    if (!cel) e.telefono = 'Inserisci il tuo cellulare';
+    else if (!cellulare(cel)) e.telefono = 'Inserisci un numero di cellulare valido (es. 391 234 5678)';
+    if (!val('azienda').trim()) e.azienda = 'Inserisci il nome della ditta';
+    if (!val('forma')) e.forma = 'Scegli la forma societaria';
+    if (!document.getElementById('privacy').checked) e.privacy = "Devi accettare l'informativa privacy per continuare";
+    ['nome', 'cognome', 'email', 'telefono', 'azienda', 'forma', 'privacy'].forEach(function (k) { mostraErrore(k, e[k]); });
+    return e;
+  }
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (Object.keys(controlla()).length) return;
+    bottone.disabled = true; bottone.textContent = 'Invio in corso…';
+    erroreInvio.hidden = true;
+    var nome = val('nome'), cognome = val('cognome'), email = val('email'), ditta = val('azienda'), forma = val('forma');
+    var adesso = new Date();
+    var quando = adesso.toLocaleString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
+    var cel = cellulare(val('telefono')) || '';
+    var perEmail = {
+      _subject: 'Nuova richiesta sessione (manutenzioni) - ' + nome + ' ' + cognome + ' - ' + ditta,
+      _template: 'table', _captcha: 'false',
+      Nome: nome, Cognome: cognome, Email: email, Cellulare: cel, 'Cellulare (grezzo)': val('telefono'),
+      'Nome della ditta': ditta, 'Forma societaria': forma, 'Data e ora invio': quando, Pagina: 'landing manutenzioni',
+      utm_source: sessione('nelia_utm_source'), utm_medium: sessione('nelia_utm_medium'),
+      utm_campaign: sessione('nelia_utm_campaign'), utm_content: sessione('nelia_utm_content'),
+      utm_term: sessione('nelia_utm_term'), fbclid: sessione('nelia_fbclid'),
+      landing_url: sessione('nelia_landing_url'), referrer: sessione('nelia_referrer')
+    };
+    // INVIO VELOCE (23/11/2026): email e Squadd partono insieme. La pagina di
+    // ringraziamento si apre appena uno dei due conferma, o al massimo dopo 3
+    // secondi (FormSubmit a volte ci mette 10-15 secondi): gli invii ancora in
+    // corso continuano anche dopo il cambio di pagina (keepalive). L'errore si
+    // vede solo se falliscono tutti e due. ANNULLA INVIO VELOCE.
+    var finito = false, falliti = 0, attesa = null;
+    var vaiAvanti = function () {
+      if (finito) return;
+      finito = true; clearTimeout(attesa);
+      try { sessionStorage.setItem('nelia_lead_pending', '1'); } catch (e) {}
+      window.location.href = 'grazie.html';
+    };
+    var fallito = function () {
+      falliti += 1;
+      if (falliti < 2 || finito) return;
+      finito = true; clearTimeout(attesa);
+      bottone.disabled = false; bottone.textContent = testoBottone;
+      erroreInvio.textContent = 'Non siamo riusciti a inviare la richiesta. Riprova tra un istante o scrivici a info@mynelia.it.';
+      erroreInvio.hidden = false;
+    };
+    var riuscito = function (r) { if (!r.ok) throw new Error('invio_fallito'); };
+    // Email: modulo semplice (senza controllo preventivo del browser), cosi' continua anche cambiando pagina.
+    var datiEmail = new URLSearchParams();
+    Object.keys(perEmail).forEach(function (k) { datiEmail.append(k, perEmail[k] == null ? '' : String(perEmail[k])); });
+    try {
+      fetch('https://formsubmit.co/ajax/info@mynelia.it', {
+        method: 'POST', headers: { Accept: 'application/json' }, keepalive: true, body: datiEmail
+      }).then(riuscito).then(vaiAvanti, fallito);
+    } catch (e) { fallito(); }
+    try {
+      fetch('https://prova.mynelia.it/api/public/squadd-webhook', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true,
+        body: JSON.stringify({
+          first_name: nome, last_name: cognome, email: email, phone: cel, nome_della_ditta: ditta + ' (' + forma + ')',
+          provenienza: sessione('nelia_utm_source'), campagna: sessione('nelia_utm_campaign'),
+          utm_medium: sessione('nelia_utm_medium'), utm_content: sessione('nelia_utm_content'),
+          fbclid: sessione('nelia_fbclid'), landing_url: sessione('nelia_landing_url'),
+          consenso_privacy: true, data_invio: adesso.toISOString()
+        })
+      }).then(riuscito).then(vaiAvanti, fallito);
+    } catch (e) { fallito(); }
+    if (!finito) attesa = setTimeout(vaiAvanti, 3000);
+  });
+})();
+</script>
+<script>
+// Animazioni all'arrivo dei blocchi mentre si scorre (una volta sola).
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var d = document.documentElement; d.classList.add('anim');
+  var sel = 'section h2, section p.uppercase, section .rounded-\\[12px\\], section .rounded-\\[14px\\], section .rounded-\\[16px\\], section blockquote, section figure, section .max-w-\\[340px\\], #form';
+  var vedi = [];
+  document.querySelectorAll(sel).forEach(function (el) {
+    if (el.closest('#cookie-banner') || el.closest('#barra-fissa') || el.parentElement.closest('.a-su,.a-foto')) return;
+    if (el.closest('section') === document.querySelector('section')) return; // la parte alta si vede subito
+    el.classList.add(el.matches('figure, .max-w-\\[340px\\]') ? 'a-foto' : 'a-su');
+    var fratelli = Array.prototype.filter.call(el.parentElement.children, function (c) { return c.matches(sel); });
+    if (fratelli.length > 1 && /grid|flex|space-y/.test(el.parentElement.className)) el.style.transitionDelay = Math.min(fratelli.indexOf(el), 4) * 90 + 'ms';
+    vedi.push(el);
+  });
+  function conta(el) {
+    var fine = +el.getAttribute('data-conta'), dopo = el.getAttribute('data-dopo') || '', t0 = null;
+    function passo(t) { if (!t0) t0 = t; var k = Math.min((t - t0) / 1100, 1), v = Math.round(fine * (1 - Math.pow(1 - k, 3))); el.textContent = v + dopo; if (k < 1) requestAnimationFrame(passo); }
+    requestAnimationFrame(passo);
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visto'); io.unobserve(e.target);
+      e.target.querySelectorAll('[data-conta]').forEach(conta);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  vedi.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
